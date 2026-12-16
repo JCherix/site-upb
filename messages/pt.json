@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "title": "UP Bioprodutos · Biotecnologia que transforma resíduos em valor",
+    "description": "A UP Bioprodutos desenvolve ácido butírico de origem biológica a partir de resíduos agroindustriais, por fermentação com microrganismos naturais. Química renovável feita no Brasil."
+  },
+  "nav": {
+    "concept": "Conceito",
+    "technology": "Tecnologia",
+    "applications": "Aplicações",
+    "sustainability": "Sustentabilidade",
+    "journey": "Trajetória",
+    "contact": "Contato",
+    "skip": "Pular para o conteúdo",
+    "switchLabel": "English",
+    "switchShort": "EN",
+    "menu": "Menu",
+    "plant": "Usina",
+    "lab": "Laboratório",
+    "pilot": "Planta piloto",
+    "purification": "Purificação",
+    "advantages": "Diferenciais",
+    "partners": "Parceiros"
+  },
+  "hero": {
+    "eyebrow": "Química renovável · Feita no Brasil",
+    "title": "Biotecnologia que transforma resíduos em valor.",
+    "lead": "Produzimos ácido butírico de origem biológica a partir de efluentes da agroindústria, usando fermentação com microrganismos naturais. Uma alternativa sustentável aos insumos derivados do petróleo.",
+    "ctaPrimary": "Fale com a gente",
+    "ctaSecondary": "Conheça a tecnologia",
+    "caption": "Planta piloto da UP Bioprodutos, instalada dentro de uma usina parceira"
+  },
+  "concept": {
+    "eyebrow": "Conceito",
+    "title": "Do resíduo ao produto de alto valor",
+    "lead": "A UP Bioprodutos nasceu de uma ideia simples: o que hoje é tratado como passivo ambiental pode se tornar matéria-prima para a indústria química.",
+    "traditionalTitle": "O modelo tradicional",
+    "traditionalText": "O resíduo é transformado em um produto de valor igual ou inferior, ou simplesmente descartado.",
+    "upbTitle": "O modelo UP Bioprodutos",
+    "upbText": "O resíduo de baixo valor vira um insumo químico de alto valor agregado, com aproveitamento completo da matéria orgânica."
+  },
+  "technology": {
+    "eyebrow": "Tecnologia",
+    "title": "Uma biorrefinaria que une biologia e química",
+    "lead": "Nosso processo integra fermentação e purificação em uma única plataforma, pensada para operar junto às próprias unidades agroindustriais.",
+    "steps": [
+      {
+        "title": "Resíduo agroindustrial",
+        "text": "Efluentes ricos em açúcares, como os da produção de açúcar, entram como matéria-prima."
+      },
+      {
+        "title": "Fermentação",
+        "text": "Comunidades de microrganismos naturais convertem a matéria orgânica em ácidos orgânicos."
+      },
+      {
+        "title": "Escala piloto",
+        "text": "Em nosso reator piloto, a fermentação é validada com efluentes reais, em condições próximas às industriais."
+      },
+      {
+        "title": "Separação e purificação",
+        "text": "Etapas de extração e destilação recuperam e concentram o produto final."
+      },
+      {
+        "title": "Ácido butírico e coprodutos",
+        "text": "O resultado é ácido butírico de origem biológica e um fertilizante que volta para a lavoura."
+      }
+    ],
+    "gallery": {
+      "reactor": "Reator piloto",
+      "purification": "Planta de purificação",
+      "lab": "Laboratório"
+    },
+    "images": [
+      "Efluentes da usina",
+      "Reator de fermentação de bancada",
+      "Reator da planta piloto",
+      "Destilação",
+      "Produto purificado"
+    ]
+  },
+  "advantages": {
+    "eyebrow": "Diferenciais",
+    "title": "O que torna nosso processo diferente",
+    "items": [
+      {
+        "title": "Microrganismos não modificados",
+        "text": "Trabalhamos com microrganismos naturais, sem modificação genética."
+      },
+      {
+        "title": "Culturas mistas",
+        "text": "Consórcios microbianos robustos dispensam condições estéreis, o que simplifica a operação e reduz o investimento."
+      },
+      {
+        "title": "Matéria-prima flexível",
+        "text": "O processo pode usar diferentes subprodutos orgânicos: da cana-de-açúcar, de grãos, da indústria cervejeira e outros."
+      },
+      {
+        "title": "Lixo zero",
+        "text": "Além do ácido, o processo gera fertilizante e devolve valor à cadeia produtiva."
+      },
+      {
+        "title": "Sem competir com alimentos",
+        "text": "Usamos resíduos, e não matérias-primas que poderiam servir de alimento."
+      },
+      {
+        "title": "Pioneirismo regional",
+        "text": "Somos a primeira iniciativa do tipo no Brasil e na América Latina."
+      }
+    ]
+  },
+  "applications": {
+    "eyebrow": "Aplicações",
+    "title": "Ácido butírico: um ingrediente versátil",
+    "lead": "O ácido butírico é um ácido orgânico presente naturalmente em alimentos como a manteiga. Ele é usado como ingrediente e como bloco de construção em diversas indústrias. Hoje ele vem quase todo de rotas petroquímicas, e nós oferecemos uma versão de origem biológica.",
+    "items": [
+      {
+        "title": "Aromas e fragrâncias",
+        "text": "Base para notas frutadas e para ésteres usados em perfumaria e aromas."
+      },
+      {
+        "title": "Nutrição animal",
+        "text": "Aditivo que contribui para a saúde intestinal dos animais e ajuda a reduzir o uso de antibióticos."
+      },
+      {
+        "title": "Alimentos",
+        "text": "Aditivo e ingrediente para a indústria de alimentos e bebidas."
+      },
+      {
+        "title": "Farmacêutico",
+        "text": "Intermediário de síntese para a indústria farmacêutica."
+      },
+      {
+        "title": "Cosméticos",
+        "text": "Matéria-prima para a síntese de ingredientes cosméticos."
+      },
+      {
+        "title": "Química e materiais",
+        "text": "Bloco de construção para lubrificantes, materiais e outras especialidades químicas."
+      }
+    ]
+  },
+  "sustainability": {
+    "eyebrow": "Sustentabilidade",
+    "title": "Química que fecha o ciclo",
+    "items": [
+      {
+        "title": "Economia circular",
+        "text": "Efluentes que seriam passivo ambiental viram insumo de alto valor."
+      },
+      {
+        "title": "Menos petróleo",
+        "text": "Uma alternativa de origem biológica a moléculas hoje produzidas a partir de fontes fósseis."
+      },
+      {
+        "title": "Menor pegada de carbono",
+        "text": "O carbono do resíduo é aproveitado em um produto em vez de ir para a atmosfera."
+      },
+      {
+        "title": "Produção nacional",
+        "text": "Um insumo hoje importado passa a ser produzido no Brasil, perto de quem usa."
+      }
+    ]
+  },
+  "journey": {
+    "eyebrow": "Trajetória",
+    "title": "Da bancada à escala piloto",
+    "steps": [
+      {
+        "title": "Pesquisa e prova de conceito",
+        "text": "Desenvolvimento da rota de fermentação de efluentes agroindustriais para produzir ácidos orgânicos."
+      },
+      {
+        "title": "Apoio da FAPESP",
+        "text": "Aprovação no programa PIPE, de inovação em pequenas empresas, e consolidação do processo em laboratório."
+      },
+      {
+        "title": "Planta piloto",
+        "text": "Instalação e operação de uma planta piloto dentro de uma usina parceira, com efluentes reais da produção de açúcar."
+      },
+      {
+        "title": "Escalonamento",
+        "text": "Próxima etapa: escala pré-industrial e validação comercial com clientes."
+      }
+    ]
+  },
+  "partners": {
+    "title": "Instituições e parceiros",
+    "lead": "Desenvolvemos nossa tecnologia junto a instituições de pesquisa e parceiros industriais de referência."
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos conversar?",
+    "lead": "Quer conhecer nosso processo, receber amostras ou discutir uma parceria? Fale com a nossa equipe.",
+    "commercial": "Comercial",
+    "technical": "Técnico",
+    "location": "Endereço",
+    "locationValue": "Fazenda Jacutinga, s/n · Prédio 3, Sala 1 · Bairro Mil Alqueires (Zona Rural) · Lucélia, SP · CEP 17789-899",
+    "cta": "Enviar e-mail"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados.",
+    "tagline": "Biotecnologia que transforma resíduos em valor.",
+    "address": "Fazenda Jacutinga, s/n · Prédio 3, Sala 1 · Bairro Mil Alqueires (Zona Rural) · Lucélia, SP · CEP 17789-899"
+  },
+  "statement": {
+    "text": "Acreditamos que a química do futuro será feita a partir do que hoje é descartado.",
+    "sub": "Por isso unimos biotecnologia e engenharia de processos para transformar efluentes agroindustriais em ingredientes renováveis."
+  },
+  "origin": {
+    "eyebrow": "Onde tudo começa",
+    "title": "Na usina, o resíduo vira matéria-prima",
+    "text": "Nossa planta piloto opera dentro de uma usina de açúcar parceira. Os efluentes do processo seguem direto para a fermentação, sem transporte e sem desperdício.",
+    "caption": "Usina parceira onde opera a planta piloto da UP Bioprodutos"
+  },
+  "video": {
+    "eyebrow": "Planta piloto",
+    "title": "Conheça nossa planta piloto",
+    "text": "Instalada dentro de uma usina parceira, a planta piloto valida o processo com efluentes reais, em condições próximas às de uma operação industrial.",
+    "place": "Planta piloto em operação dentro de uma usina parceira",
+    "photos": {
+      "overview": "Visão geral da planta piloto",
+      "tanks": "Tanques de processo",
+      "reactor": "Reator e painel de controle",
+      "interior": "Linha de processo"
+    }
+  },
+  "lab": {
+    "eyebrow": "Laboratório",
+    "title": "Do laboratório à planta piloto, no mesmo lugar",
+    "text": "Nosso laboratório fica dentro da usina parceira, ao lado da planta piloto. Isso nos permite testar, ajustar e escalar o processo com rapidez.",
+    "highlights": [
+      {
+        "title": "Biorreatores",
+        "text": "Fermentação controlada em bancada"
+      },
+      {
+        "title": "Análises",
+        "text": "Acompanhamento de processo e de produto"
+      },
+      {
+        "title": "Escala",
+        "text": "Integração direta com a planta piloto"
+      }
+    ],
+    "photos": {
+      "bioreactor": "Biorreator de bancada",
+      "centrifuge": "Centrífuga",
+      "hood": "Capela de análises"
+    }
+  },
+  "research": {
+    "eyebrow": "Concentração e purificação",
+    "title": "Do caldo fermentado ao produto purificado",
+    "text": "Nosso desenvolvimento acontece junto a universidades de referência. Na Faculdade de Engenharia Química da UNICAMP, estudamos e otimizamos as etapas de separação e purificação, com apoio de simulação de processos.",
+    "items": {
+      "column": "Coluna de destilação piloto",
+      "packing": "Recheio da coluna",
+      "centrifuge": "Preparação de amostras",
+      "simulation": "Simulação de processos",
+      "anaerobic": "Cultivo anaeróbio",
+      "lab": "Laboratório de análises"
+    }
+  }
+}

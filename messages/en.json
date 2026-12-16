@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "title": "UP Bioprodutos · Biotechnology that turns waste into value",
+    "description": "UP Bioprodutos develops bio-based butyric acid from agro-industrial waste streams, through fermentation with naturally occurring microorganisms. Renewable chemistry made in Brazil."
+  },
+  "nav": {
+    "concept": "Concept",
+    "technology": "Technology",
+    "applications": "Applications",
+    "sustainability": "Sustainability",
+    "journey": "Journey",
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "switchLabel": "Português",
+    "switchShort": "PT",
+    "menu": "Menu",
+    "plant": "Mill",
+    "lab": "Laboratory",
+    "pilot": "Pilot plant",
+    "purification": "Purification",
+    "advantages": "Advantages",
+    "partners": "Partners"
+  },
+  "hero": {
+    "eyebrow": "Renewable chemistry · Made in Brazil",
+    "title": "Biotechnology that turns waste into value.",
+    "lead": "We produce bio-based butyric acid from agro-industrial effluents, using fermentation with naturally occurring microorganisms. A sustainable alternative to petroleum-derived chemicals.",
+    "ctaPrimary": "Get in touch",
+    "ctaSecondary": "Explore the technology",
+    "caption": "UP Bioprodutos pilot plant, installed inside a partner mill"
+  },
+  "concept": {
+    "eyebrow": "Concept",
+    "title": "From waste to high-value product",
+    "lead": "UP Bioprodutos was founded on a simple idea: what is treated today as an environmental liability can become a raw material for the chemical industry.",
+    "traditionalTitle": "The traditional model",
+    "traditionalText": "Waste is turned into a product of equal or lower value, or simply discarded.",
+    "upbTitle": "The UP Bioprodutos model",
+    "upbText": "Low-value waste becomes a high-value chemical, making full use of its organic matter."
+  },
+  "technology": {
+    "eyebrow": "Technology",
+    "title": "A biorefinery that brings biology and chemistry together",
+    "lead": "Our process integrates fermentation and purification in a single platform, designed to operate right next to agro-industrial plants.",
+    "steps": [
+      {
+        "title": "Agro-industrial waste",
+        "text": "Sugar-rich effluents, such as those from sugar production, are our feedstock."
+      },
+      {
+        "title": "Fermentation",
+        "text": "Communities of naturally occurring microorganisms convert organic matter into organic acids."
+      },
+      {
+        "title": "Pilot scale",
+        "text": "In our pilot reactor, fermentation is validated with real effluents, under near-industrial conditions."
+      },
+      {
+        "title": "Separation and purification",
+        "text": "Extraction and distillation steps recover and concentrate the final product."
+      },
+      {
+        "title": "Butyric acid and co-products",
+        "text": "The output is bio-based butyric acid plus a fertilizer that goes back to the field."
+      }
+    ],
+    "gallery": {
+      "reactor": "Pilot reactor",
+      "purification": "Purification unit",
+      "lab": "Laboratory"
+    },
+    "images": [
+      "Mill effluents",
+      "Bench-top fermentation reactor",
+      "Pilot plant reactor",
+      "Distillation",
+      "Purified product"
+    ]
+  },
+  "advantages": {
+    "eyebrow": "Advantages",
+    "title": "What makes our process different",
+    "items": [
+      {
+        "title": "Non-GMO microorganisms",
+        "text": "We work with naturally occurring microorganisms, with no genetic modification."
+      },
+      {
+        "title": "Mixed cultures",
+        "text": "Robust microbial consortia do not require sterile conditions, which simplifies operations and lowers capital costs."
+      },
+      {
+        "title": "Flexible feedstock",
+        "text": "The process can run on different organic by-products: from sugarcane, grains, brewing and more."
+      },
+      {
+        "title": "Zero waste",
+        "text": "Besides the acid, the process yields a fertilizer and returns value to the supply chain."
+      },
+      {
+        "title": "No competition with food",
+        "text": "We use waste streams, not raw materials that could feed people."
+      },
+      {
+        "title": "Regional pioneer",
+        "text": "We are the first initiative of this kind in Brazil and Latin America."
+      }
+    ]
+  },
+  "applications": {
+    "eyebrow": "Applications",
+    "title": "Butyric acid: a versatile ingredient",
+    "lead": "Butyric acid is an organic acid naturally found in foods such as butter. It is used as an ingredient and as a building block across many industries. Today it comes almost entirely from petrochemical routes, and we offer a bio-based version.",
+    "items": [
+      {
+        "title": "Flavors and fragrances",
+        "text": "Base for fruity notes and for esters used in perfumery and flavors."
+      },
+      {
+        "title": "Animal nutrition",
+        "text": "An additive that supports gut health in livestock and helps reduce antibiotic use."
+      },
+      {
+        "title": "Food",
+        "text": "Additive and ingredient for the food and beverage industry."
+      },
+      {
+        "title": "Pharmaceuticals",
+        "text": "Synthesis intermediate for the pharmaceutical industry."
+      },
+      {
+        "title": "Cosmetics",
+        "text": "Raw material for the synthesis of cosmetic ingredients."
+      },
+      {
+        "title": "Chemicals and materials",
+        "text": "Building block for lubricants, materials and other specialty chemicals."
+      }
+    ]
+  },
+  "sustainability": {
+    "eyebrow": "Sustainability",
+    "title": "Chemistry that closes the loop",
+    "items": [
+      {
+        "title": "Circular economy",
+        "text": "Effluents that would be an environmental liability become a high-value input."
+      },
+      {
+        "title": "Less petroleum",
+        "text": "A bio-based alternative to molecules that are produced from fossil sources today."
+      },
+      {
+        "title": "Lower carbon footprint",
+        "text": "The carbon in the waste ends up in a product instead of the atmosphere."
+      },
+      {
+        "title": "Local production",
+        "text": "A chemical that Brazil imports today can be produced locally, close to its users."
+      }
+    ]
+  },
+  "journey": {
+    "eyebrow": "Journey",
+    "title": "From the bench to pilot scale",
+    "steps": [
+      {
+        "title": "Research and proof of concept",
+        "text": "Development of a fermentation route that turns agro-industrial effluents into organic acids."
+      },
+      {
+        "title": "FAPESP support",
+        "text": "Selected for the FAPESP PIPE small-business innovation program, consolidating the process in the lab."
+      },
+      {
+        "title": "Pilot plant",
+        "text": "Installation and operation of a pilot plant inside a partner mill, running on real effluents from sugar production."
+      },
+      {
+        "title": "Scale-up",
+        "text": "Next step: pre-industrial scale and commercial validation with customers."
+      }
+    ]
+  },
+  "partners": {
+    "title": "Institutions and partners",
+    "lead": "We develop our technology together with leading research institutions and industrial partners."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let’s talk",
+    "lead": "Want to learn about our process, request samples or discuss a partnership? Reach out to our team.",
+    "commercial": "Commercial",
+    "technical": "Technical",
+    "location": "Address",
+    "locationValue": "Fazenda Jacutinga, s/n · Building 3, Room 1 · Bairro Mil Alqueires (rural area) · Lucélia, SP, Brazil · CEP 17789-899",
+    "cta": "Send an email"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Biotechnology that turns waste into value.",
+    "address": "Fazenda Jacutinga, s/n · Building 3, Room 1 · Bairro Mil Alqueires (rural area) · Lucélia, SP, Brazil · CEP 17789-899"
+  },
+  "statement": {
+    "text": "We believe the chemistry of the future will be made from what is thrown away today.",
+    "sub": "That is why we combine biotechnology and process engineering to turn agro-industrial effluents into renewable ingredients."
+  },
+  "origin": {
+    "eyebrow": "Where it all begins",
+    "title": "At the mill, waste becomes feedstock",
+    "text": "Our pilot plant runs inside a partner sugar mill. Process effluents go straight to fermentation, with no transport and no waste.",
+    "caption": "Partner mill where the UP Bioprodutos pilot plant operates"
+  },
+  "video": {
+    "eyebrow": "Pilot plant",
+    "title": "Inside our pilot plant",
+    "text": "Installed inside a partner mill, the pilot plant validates the process with real effluents, under conditions close to industrial operation.",
+    "place": "Pilot plant running inside a partner mill",
+    "photos": {
+      "overview": "Pilot plant overview",
+      "tanks": "Process tanks",
+      "reactor": "Reactor and control panel",
+      "interior": "Process line"
+    }
+  },
+  "lab": {
+    "eyebrow": "Laboratory",
+    "title": "From the lab to the pilot plant, in one place",
+    "text": "Our laboratory sits inside the partner mill, right next to the pilot plant. This lets us test, adjust and scale the process quickly.",
+    "highlights": [
+      {
+        "title": "Bioreactors",
+        "text": "Controlled bench-scale fermentation"
+      },
+      {
+        "title": "Analysis",
+        "text": "Process and product monitoring"
+      },
+      {
+        "title": "Scale-up",
+        "text": "Direct link to the pilot plant"
+      }
+    ],
+    "photos": {
+      "bioreactor": "Bench-top bioreactor",
+      "centrifuge": "Centrifuge",
+      "hood": "Fume hood"
+    }
+  },
+  "research": {
+    "eyebrow": "Concentration and purification",
+    "title": "From fermentation broth to purified product",
+    "text": "We develop our technology together with leading universities. At the UNICAMP School of Chemical Engineering, we study and optimize the separation and purification steps, supported by process simulation.",
+    "items": {
+      "column": "Pilot distillation column",
+      "packing": "Column packing",
+      "centrifuge": "Sample preparation",
+      "simulation": "Process simulation",
+      "anaerobic": "Anaerobic cultivation",
+      "lab": "Analytical laboratory"
+    }
+  }
+}

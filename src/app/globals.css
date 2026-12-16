@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand — taken from the UP Bioprodutos logo */
+  --color-teal-950: #022826;
+  --color-teal-900: #043a38;
+  --color-teal-800: #064b48;
+  --color-teal-700: #0b5d58;
+  --color-teal-600: #16736c;
+  --color-teal-100: #d9ebe8;
+  --color-teal-50: #eef6f4;
+
+  --color-leaf-600: #2f8a24;
+  --color-leaf-500: #3d9e2c;
+  --color-leaf-400: #5cb83a;
+  --color-leaf-200: #c6e6b4;
+  --color-leaf-50: #f1f8ec;
+
+  --color-paper: #fafbf8;
+  --color-ink: #0f1c1b;
+  --color-ink-soft: #3c4b4a;
+  --color-line: #dfe6e3;
+
+  --font-sans:
+    var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(4 58 56 / 0.04), 0 6px 20px rgb(4 58 56 / 0.06);
+  --shadow-card-hover: 0 2px 4px rgb(4 58 56 / 0.06), 0 16px 40px rgb(4 58 56 / 0.12);
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-line);
+  }
+
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-leaf-500);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: var(--color-leaf-200);
+    color: var(--color-teal-950);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer utilities {
+  .container-page {
+    width: 100%;
+    max-width: 75rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+}
