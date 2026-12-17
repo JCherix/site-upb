@@ -37,7 +37,7 @@ const APPLICATION_ICONS = [Flower2, PawPrint, Utensils, Pill, Sparkles, Cog];
 const APPLICATION_IMAGES = ["app-aromas", "app-animal", "app-alimentos", "app-farma", "app-cosmeticos", "app-quimica"];
 const SUSTAINABILITY_ICONS = [Recycle, Fuel, CloudOff, Globe2];
 const RESEARCH = [
-  ["destilacao-recheio", "packing", "md:col-span-2 md:row-span-2"],
+  ["destilacao-recheio", "packing", "col-span-2 md:row-span-2"],
   ["lab-coluna-operacao", "column", "md:col-span-2"],
   ["lab-simulacao", "simulation", "md:col-span-2"],
 ] as const;
@@ -556,9 +556,11 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                         <p className="font-semibold">{c.name}</p>
                         <a
                           href={`mailto:${c.email}`}
-                          className="text-sm break-all text-teal-100 underline-offset-4 hover:underline"
+                          className="text-sm text-teal-100 underline-offset-4 hover:underline"
                         >
-                          {c.email}
+                          {/* break only after the @ on narrow screens */}
+                          {c.email.split("@")[0]}@<wbr />
+                          {c.email.split("@")[1]}
                         </a>
                       </dd>
                     </div>
