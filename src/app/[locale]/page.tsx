@@ -377,7 +377,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                     <div className="relative aspect-[16/10] overflow-hidden">
                       <img
                         src={img(ADVANTAGE_IMAGES[i] ?? "dif-alimentos")}
-                        alt=""
+                        alt={item.title}
                         loading="lazy"
                         className="size-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />
@@ -417,7 +417,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                     <div className="relative aspect-[4/3] overflow-hidden">
                       <img
                         src={img(APPLICATION_IMAGES[i] ?? "app-quimica")}
-                        alt=""
+                        alt={item.title}
                         loading="lazy"
                         className="size-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />
